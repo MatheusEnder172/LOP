@@ -1,0 +1,21 @@
+conjunto,modelo,n_ensaios,n_pontos,R2,RMSE,MAE,Emax
+Treino,White-box,13,91,0.89,0.0682,0.0488,0.1634
+Treino,Black-box,13,91,0.9993,0.0055,0.0042,0.0198
+Treino,PINN,13,91,0.9981,0.0089,0.0061,0.033
+Treino,Híbrido paralelo,13,91,0.9967,0.0118,0.0086,0.036
+Treino,Híbrido serial,13,91,0.995,0.0145,0.0106,0.0371
+Teste cego,White-box,3,21,-0.6747,0.078,0.0637,0.1255
+Teste cego,Black-box,3,21,0.9067,0.0184,0.0136,0.0418
+Teste cego,PINN,3,21,0.9364,0.0152,0.0123,0.036
+Teste cego,Híbrido paralelo,3,21,0.8149,0.0259,0.0177,0.085
+Teste cego,Híbrido serial,3,21,0.8881,0.0202,0.0165,0.0403
+Global,White-box,16,112,0.8709,0.0702,0.0516,0.1634
+Global,Black-box,16,112,0.9977,0.0094,0.006,0.0418
+Global,PINN,16,112,0.9972,0.0104,0.0072,0.036
+Global,Híbrido paralelo,16,112,0.9937,0.0155,0.0103,0.085
+Global,Híbrido serial,16,112,0.9935,0.0157,0.0117,0.0403
+Ensaios novos,White-box,4,24,0.8334,0.0817,0.0712,0.1462
+Ensaios novos,Black-box,4,24,0.8507,0.0774,0.0622,0.1983
+Ensaios novos,PINN,4,24,0.8398,0.0801,0.066,0.1985
+Ensaios novos,Híbrido paralelo,4,24,0.8988,0.0637,0.0545,0.1175
+Ensaios novos,Híbrido serial,4,24,0.8344,0.0815,0.0645,0.2006

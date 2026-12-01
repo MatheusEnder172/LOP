@@ -494,7 +494,7 @@ def fig_arquitetura_mlp() -> None:
     w, h, y0 = 3.2, 3.0, 10.6
     etapas = [
         ("Entradas\npadronizadas\n\n$\\tilde{C}_{A0}$, $\\tilde{\\eta}$, $\\tilde{t}$", LIGHTER, NAVY),
-        ("Transformação\ntemporal\n\n$\\tilde{t}\\ \\rightarrow\\ \\tilde{\\tau}$\n(ln $t$ padronizado)", ORANGE_LIGHT, ORANGE),
+        ("Transformação\ntemporal\n\n$\\tilde{t}\\ \\rightarrow\\ \\tilde{\\tau}$\n(ln($t$) padronizado)", ORANGE_LIGHT, ORANGE),
         ("Bloco\nresidual 1\n\n3 → 90", LIGHT, BLUE),
         ("Bloco\nresidual 2\n\n90 → 45", LIGHT, BLUE),
         ("Bloco\nresidual 3\n\n45 → 22", LIGHT, BLUE),
@@ -719,7 +719,7 @@ def fig_busca_hiperparametros() -> None:
     ax.text(14.6, 14.9, "(b) Sequência de seleção", fontsize=12, color=NAVY)
     seq = [
         ("Busca 1: 1 a 4 camadas; parada antecipada\nou épocas fixas (423 tentativas, 3 sementes)", LIGHT, BLUE),
-        ("Busca 2: espaço ampliado nos limites da busca 1\n(até 8 camadas, ln t, blocos residuais; 523 tentativas)",
+        ("Busca 2: espaço ampliado nos limites da busca 1\n(até 8 camadas, ln(t), blocos residuais; 523 tentativas)",
          LIGHT, BLUE),
         ("Finalistas reavaliados com 10 sementes\n(5 melhores de cada busca e a configuração de referência)",
          TEAL_LIGHT, TEAL),

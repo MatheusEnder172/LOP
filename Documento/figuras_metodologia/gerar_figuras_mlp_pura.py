@@ -136,7 +136,7 @@ def fig_arquitetura() -> None:
     w, h, y0 = 3.2, 3.2, 11.7
     etapas = [
         ("Entradas\n\n$C_{A0}$, $\\eta$, $t$\n($t>0$)", LIGHTER, NAVY),
-        ("Padronização\n(escore Z)\n\n$\\tilde{C}_{A0}$, $\\tilde{\\eta}$\ne ln $t$ padronizado", ORANGE_LIGHT, ORANGE),
+        ("Padronização\n(escore Z)\n\n$\\tilde{C}_{A0}$, $\\tilde{\\eta}$\ne ln($t$) padronizado", ORANGE_LIGHT, ORANGE),
         (f"Camada\noculta 1\n\nlinear {dims[0]} → {dims[1]}\n+ GELU", LIGHT, BLUE),
         (f"Camada\noculta 2\n\nlinear {dims[1]} → {dims[2]}\n+ GELU", LIGHT, BLUE),
         (f"Camada\noculta 3\n\nlinear {dims[2]} → {dims[3]}\n+ GELU", LIGHT, BLUE),
